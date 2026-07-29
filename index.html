@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlameHouse — Fast Food, Fired Fresh</title>
+<meta name="description" content="FlameHouse: bold, fast, flame-grilled food delivered to your door.">
+
+<!-- Google Font: Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader">
+  <div class="loader-flame">
+    <span></span><span></span><span></span>
+  </div>
+  <p class="loader-text">FLAMEHOUSE</p>
+</div>
+
+<!-- ============ CUSTOM CURSOR GLOW (bg ambient) ============ -->
+<div class="bg-glow" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo"><span class="logo-flame">🔥</span>Flame<span>House</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#offers" class="nav-link">Special Offers</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">🌙</button>
+      <button class="cart-btn" id="cartBtn" aria-label="Cart">🛒 <span class="cart-count" id="cartCount">0</span></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="floating-icons" aria-hidden="true">
+    <span style="--i:1">🍔</span><span style="--i:2">🍕</span><span style="--i:3">🍟</span>
+    <span style="--i:4">🌭</span><span style="--i:5">🥤</span><span style="--i:6">🍗</span>
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow reveal">FAST · FRESH · FLAME-GRILLED</p>
+    <h1 class="hero-title reveal">
+      <span id="typedText"></span><span class="cursor-blink">|</span>
+    </h1>
+    <p class="hero-subtitle reveal">Bold flavors, fired up in minutes and dropped straight at your door — because great food shouldn't make you wait.</p>
+    <div class="hero-btns reveal">
+      <a href="#menu" class="btn btn-primary ripple">Order Now</a>
+      <a href="#menu" class="btn btn-outline ripple">View Menu</a>
+    </div>
+  </div>
+  <a href="#menu" class="scroll-down" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- Grill-line divider (signature motif) -->
+<div class="grill-divider" aria-hidden="true"></div>
+
+<!-- ============ FEATURED CATEGORIES ============ -->
+<section class="section" id="categories">
+  <div class="container">
+    <p class="tag reveal-up">What are you craving?</p>
+    <h2 class="section-title reveal-up">Featured Categories</h2>
+
+    <div class="category-grid" id="categoryGrid"></div>
+  </div>
+</section>
+
+<div class="grill-divider" aria-hidden="true"></div>
+
+<!-- ============ POPULAR MENU ============ -->
+<section class="section" id="menu">
+  <div class="container">
+    <p class="tag reveal-up">Fan Favorites</p>
+    <h2 class="section-title reveal-up">Popular Menu</h2>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div class="about-text reveal-up">
+      <p class="tag">Our Story</p>
+      <h2 class="section-title left">Grilled With Passion Since 2010</h2>
+      <p>FlameHouse started as a single street cart with one grill and a big idea: fast food doesn't have to mean average food. Today we're a family of flame-grill fanatics serving a neighborhood of hungry regulars, one sizzling order at a time.</p>
+      <ul class="about-list">
+        <li>🥩 <strong>Quality Ingredients</strong> — sourced fresh, daily</li>
+        <li>⚡ <strong>Fast Delivery</strong> — hot food, in 30 minutes or less</li>
+        <li>👨‍🍳 <strong>Expert Chefs</strong> — 15+ years of flame-grill mastery</li>
+      </ul>
+    </div>
+
+    <div class="stats-grid reveal-up">
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="15">0</h3><p>Years of Flavor</p>
+      </div>
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="120">0</h3><p>Menu Items</p>
+      </div>
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="50000">0</h3><p>Happy Customers</p>
+      </div>
+      <div class="stat-card glass">
+        <h3 class="counter" data-target="30">0</h3><p>Min Avg Delivery</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="grill-divider" aria-hidden="true"></div>
+
+<!-- ============ SPECIAL OFFERS ============ -->
+<section class="section offers" id="offers">
+  <div class="container">
+    <p class="tag reveal-up">Don't Miss Out</p>
+    <h2 class="section-title reveal-up">Special Offers</h2>
+
+    <div class="offers-grid">
+      <div class="offer-card glass reveal-up">
+        <h3>🍔 50% OFF</h3>
+        <p>On all flame-grilled burgers, every Tuesday.</p>
+        <div class="countdown" id="countdown1">
+          <div><span class="cd-num">00</span><span class="cd-label">Days</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Hrs</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Min</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Sec</span></div>
+        </div>
+      </div>
+      <div class="offer-card glass reveal-up">
+        <h3>🍕 Buy 1 Get 1</h3>
+        <p>Free pizza on every large order, this weekend only.</p>
+        <div class="countdown" id="countdown2">
+          <div><span class="cd-num">00</span><span class="cd-label">Days</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Hrs</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Min</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Sec</span></div>
+        </div>
+      </div>
+      <div class="offer-card glass reveal-up">
+        <h3>🚀 Free Delivery</h3>
+        <p>On every order above $25, no promo code needed.</p>
+        <div class="countdown" id="countdown3">
+          <div><span class="cd-num">00</span><span class="cd-label">Days</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Hrs</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Min</span></div>
+          <div><span class="cd-num">00</span><span class="cd-label">Sec</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section" id="gallery">
+  <div class="container">
+    <p class="tag reveal-up">A Taste Preview</p>
+    <h2 class="section-title reveal-up">Gallery</h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <img src="" alt="Enlarged gallery image" id="lightboxImg">
+</div>
+
+<div class="grill-divider" aria-hidden="true"></div>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <p class="tag reveal-up">What People Say</p>
+    <h2 class="section-title reveal-up">Testimonials</h2>
+
+    <div class="testimonial-slider" id="testimonialSlider"></div>
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal-up">
+      <p class="tag">Get In Touch</p>
+      <h2 class="section-title left">Contact Us</h2>
+      <p>📍 42 Grill Street, Flavor Town, FT 10101</p>
+      <p>🕒 Mon–Sun: 10:00 AM – 11:00 PM</p>
+      <p>📞 +1 (555) 012-3456</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+        <a href="#" aria-label="WhatsApp">💬</a>
+      </div>
+      <div class="map-placeholder glass">Google Map Placeholder</div>
+    </div>
+
+    <form class="contact-form glass reveal-up" id="contactForm" novalidate>
+      <div class="form-group">
+        <input type="text" id="cName" placeholder="Your Name">
+        <span class="error-msg" id="err-cName"></span>
+      </div>
+      <div class="form-group">
+        <input type="email" id="cEmail" placeholder="Your Email">
+        <span class="error-msg" id="err-cEmail"></span>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="cPhone" placeholder="Your Phone">
+        <span class="error-msg" id="err-cPhone"></span>
+      </div>
+      <div class="form-group">
+        <textarea id="cMessage" rows="4" placeholder="Your Message"></textarea>
+        <span class="error-msg" id="err-cMessage"></span>
+      </div>
+      <button type="submit" class="btn btn-primary ripple full-width">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="logo footer-logo"><span class="logo-flame">🔥</span>Flame<span>House</span></a>
+      <p>Fast food, fired fresh — delivered with love since 2010.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h4>Opening Hours</h4>
+      <p>Mon – Fri: 10AM – 11PM</p><p>Sat – Sun: 9AM – 12AM</p>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <p>Get deals straight to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Email address" required>
+        <button type="submit" class="btn btn-primary small">Join</button>
+      </form>
+    </div>
+  </div>
+  <p class="copyright">© 2026 FlameHouse. All rights reserved.</p>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+</footer>
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
